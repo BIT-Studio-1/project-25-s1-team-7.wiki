@@ -1,8 +1,9 @@
 * Meaningful comments - why something is there, explain functions
-* CamelCase and Pascal
-* Be consistent
-* Use explicit variable types (no var)
-* Be clear with your documenting, commit messages, comments, etc.
+* CamelCase and Pascal for Naming conventions.
+* Be consistent - mainly use the stuff we learn in class.
+* indentation and spacing, indent by 1.
+* Use explicit variable types (**no var**, use string, bool, int, etc)
+* Be clear with your documenting, commit messages, comments, etc. You should be able to know the purpose of something at face value.
 
 https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions
 https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/identifier-names

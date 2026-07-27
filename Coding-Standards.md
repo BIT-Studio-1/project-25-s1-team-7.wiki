@@ -8,12 +8,16 @@
 * Use explicit variable types (**no var**, use string, bool, int, etc)
 * Be clear with your documenting, commit messages, comments, etc. You should be able to know the purpose of something at face value.
 
+***
+
 # Identifier Names (Methods, Variables etc.)
 
 **Identifiers MUST start with a letter or underscore**
 
 **Identifiers should NOT match the C# keywords** (if avoidable), for instance don't create a variable called `using` even if prefixed with '@' like `@using`,
 it's valid code but annoying to work with and can break if you're not careful.
+
+***
 
 https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions
 https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/identifier-names

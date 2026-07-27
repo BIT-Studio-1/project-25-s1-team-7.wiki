@@ -14,7 +14,8 @@
 
 **Identifiers MUST start with a letter or underscore**
 
-**Identifiers should NOT match the C# keywords** (if avoidable), for instance don't create a variable called `using` even if prefixed with '@' like `@using`,
+**Identifiers should NOT match the C# keywords**
+For instance don't create a variable called `using` even if prefixed with '@' like `@using`,
 it's valid code but annoying to work with and can break if you're not careful.
 
 ***

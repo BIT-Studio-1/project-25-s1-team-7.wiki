@@ -12,11 +12,14 @@
 
 # Identifier Names (Methods, Variables etc.)
 
-**Identifiers MUST start with a letter or underscore**
-
-**Identifiers should NOT match the C# keywords**
-For instance don't create a variable called `using` even if prefixed with '@' like `@using`,
-it's valid code but annoying to work with and can break if you're not careful.
+* Identifiers must start with a letter or underscore.
+* Identifiers should not match the C# keywords.
+* Interface names start with a capital `I`.
+* Use meaningful and descriptive names for variables, methods, and classes.
+* Prefer clarity over brevity.
+* Use PascalCase for class names and method names.
+* Use camelCase for method arguments, local variables, and private and internal non-constant fields.
+* Private and internal non-constant instance fields start with an underscore.
 
 ***
 

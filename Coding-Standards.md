@@ -66,6 +66,25 @@ using (StreamReader sr = new StreamReader("TestFile.txt"))
 }
 ```
 
+## Error handling
+
+- If your code can possibly throw an exception, use exception handling to cleanly deal with any errors.
+
+```csharp
+static double ComputeDistance(double x1, double y1, double x2, double y2)
+{
+    try
+    {
+        return Math.Sqrt((x1 - x2) * (x1 - x2) + (y1 - y2) * (y1 - y2));
+    }
+    catch (System.ArithmeticException ex)
+    {
+        Console.WriteLine($"Arithmetic overflow or underflow: {ex}");
+        throw;
+    }
+}
+```
+
 # Resources
 
 ## Microsoft Learn

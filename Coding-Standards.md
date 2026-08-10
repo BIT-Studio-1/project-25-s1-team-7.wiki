@@ -51,6 +51,21 @@ string displayName = $"{nameList[n].LastName}, {nameList[n].FirstName}";
 string[] vowels = [ "a", "e", "i", "o", "u" ];
 ```
 
+## 'Using' directive
+
+- Use the 'Using' directive whenever creating an object that can be disposed of later (like StreamReader)
+
+```csharp
+using (StreamReader sr = new StreamReader("TestFile.txt"))
+{
+    string line;
+    while ((line = sr.ReadLine()) != null)
+    {
+        Console.WriteLine(line);
+    }
+}
+```
+
 # Resources
 
 ## Microsoft Learn

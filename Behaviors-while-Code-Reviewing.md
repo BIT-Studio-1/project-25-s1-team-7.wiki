@@ -1,8 +1,8 @@
 # Some very general rules:
 
-* Be kind, don't focus on the negative.
+* Be kind. Important to mention negatives for improvement, but they should not be the focus.
 * Be constructive, offer advice.
-* Ask questions if need be.
+* Ask questions.
 * Be specific with your feedback.
 * Review code regularly to ensure the whole group understands what the code does at all times.
 * Be encouraging :)

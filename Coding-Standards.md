@@ -43,6 +43,14 @@ var message = """
 string displayName = $"{nameList[n].LastName}, {nameList[n].FirstName}";
 ```
 
+## Arrays and collections
+
+- Use collection expressions to initialize all collection types:
+
+```csharp`
+string[] vowels = [ "a", "e", "i", "o", "u" ];
+```
+
 # Resources
 
 ## Microsoft Learn

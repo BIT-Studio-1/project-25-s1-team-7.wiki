@@ -10,7 +10,7 @@
 
 ***
 
-# Identifier Names (Methods, Variables etc.)
+## Identifier Names (Methods, Variables etc.)
 
 * Identifiers must start with a letter or underscore.
 * Identifiers should not match the C# keywords.

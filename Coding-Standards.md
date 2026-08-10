@@ -22,6 +22,11 @@
 * Private and internal non-constant instance fields start with an underscore.
 
 ***
+# Resources
 
+## Microsoft Learn
 https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions  
-https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/identifier-names
+https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/identifier-names  
+
+## GitHub
+https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md  

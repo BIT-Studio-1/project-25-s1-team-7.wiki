@@ -1,6 +1,6 @@
 # Some very general rules:
 
-* Be kind. Important to mention negatives for improvement, but they should not be the focus.
+* Be kind. Important to mention negatives for improvement, but they shouldn't be the focus.
 * Be constructive, offer advice.
 * Ask questions.
 * Be specific with your feedback.

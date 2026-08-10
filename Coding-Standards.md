@@ -37,6 +37,12 @@ var message = """
     """;
 ```
 
+- **PLEASE USE STRING INTERPOLATION INSTEAD OF CONCATENATING STRINGS!**
+
+```csharp
+string displayName = $"{nameList[n].LastName}, {nameList[n].FirstName}";
+```
+
 # Resources
 
 ## Microsoft Learn

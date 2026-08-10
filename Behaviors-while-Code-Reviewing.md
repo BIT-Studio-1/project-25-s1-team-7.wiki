@@ -1,3 +1,5 @@
+Some very general rules:
+
 * Be kind, don't focus on the negative.
 * Be constructive, offer advice.
 * Ask questions if need be.

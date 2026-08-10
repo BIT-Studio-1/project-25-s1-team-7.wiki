@@ -47,7 +47,7 @@ string displayName = $"{nameList[n].LastName}, {nameList[n].FirstName}";
 
 - Use collection expressions to initialize all collection types:
 
-```csharp`
+```csharp
 string[] vowels = [ "a", "e", "i", "o", "u" ];
 ```
 

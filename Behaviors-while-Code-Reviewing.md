@@ -17,3 +17,4 @@
 - Can the readability of the code be improved by smaller methods?
 - Can the readability of the code be improved by different function, method or variable names?
 - Would more/better comments make the code more understandable?
+- Has the code been commented as per our coding standards document?

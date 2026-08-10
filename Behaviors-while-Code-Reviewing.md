@@ -1,4 +1,4 @@
-Some very general rules:
+# Some very general rules:
 
 * Be kind, don't focus on the negative.
 * Be constructive, offer advice.
@@ -9,7 +9,7 @@ Some very general rules:
 
 ---
 
-When doing a Code Review, consider the following questions:
+# When doing a Code Review, consider the following questions:
 
 - Does this code change accomplish what it is supposed to do?
 - Can this solution be simplified?

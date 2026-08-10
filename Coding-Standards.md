@@ -22,6 +22,21 @@
 * Private and internal non-constant instance fields start with an underscore.
 
 ***
+
+# Conventions
+
+## Strings
+
+- Prefer raw string literals to escape sequences or verbatim strings.
+
+```csharp
+var message = """
+    This is a long message that spans across multiple lines.
+    It uses raw string literals. This means we can 
+    also include characters like \n and \t without escaping them.
+    """;
+```
+
 # Resources
 
 ## Microsoft Learn
